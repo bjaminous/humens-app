@@ -1,0 +1,119 @@
+.home-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 100px;
+    overflow-y: auto;
+}
+
+.home-header {
+    margin-bottom: 32px;
+}
+
+.greeting {
+    font-size: 14px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.user-name {
+    font-size: 36px;
+    margin-top: 4px;
+}
+
+.recommendation-card {
+    background: rgba(245, 240, 232, 0.05);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 24px;
+    border: 1px solid rgba(245, 240, 232, 0.1);
+}
+
+.aura-glow {
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: var(--accent-color);
+    filter: blur(80px);
+    opacity: 0.2;
+    z-index: 0;
+}
+
+.capsule-info {
+    position: relative;
+    z-index: 1;
+}
+
+.card-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--color-gold);
+    display: block;
+    margin-bottom: 12px;
+}
+
+.capsule-name {
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+
+.notes {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.note-tag {
+    font-size: 12px;
+    padding: 4px 12px;
+    background: rgba(245, 240, 232, 0.1);
+    border-radius: 20px;
+    color: var(--text-secondary);
+}
+
+.mood-checkin {
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid rgba(245, 240, 232, 0.05);
+}
+
+.mood-checkin p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.btn-outline {
+    background: none;
+    border: 1px solid var(--color-gold);
+    color: var(--color-gold);
+    padding: 10px 20px;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-outline:active {
+    background: rgba(201, 168, 76, 0.1);
+}
+
+/* Nav Icons Mock */
+.nav-icon {
+    width: 24px;
+    height: 24px;
+    background: var(--text-secondary);
+    border-radius: 4px;
+    /* Placeholder */
+}
+
+.nav-item.active .nav-icon {
+    background: var(--color-gold);
+}

@@ -1,0 +1,236 @@
+.community-container,
+.profile-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 100px;
+    overflow-y: auto;
+}
+
+.section-title {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+}
+
+/* Community Styles */
+.status-card {
+    background: rgba(201, 168, 76, 0.1);
+    border: 1px solid var(--color-gold);
+    border-radius: var(--radius-md);
+    padding: 32px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.status-count {
+    font-size: 40px;
+    font-family: var(--font-heading);
+    color: var(--color-gold);
+}
+
+.emotion-pulse {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 40px;
+}
+
+.pulse-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--color-gold);
+    border-radius: 50%;
+    animation: glowSimple 2s infinite;
+}
+
+@keyframes glowSimple {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.5);
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.feed-item {
+    background: rgba(245, 240, 232, 0.03);
+    padding: 20px;
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+}
+
+.feed-user {
+    font-weight: 700;
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: var(--color-rose);
+}
+
+.feed-content {
+    font-style: italic;
+    font-family: var(--font-heading);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* Profile Styles */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.avatar-placeholder {
+    width: 60px;
+    height: 60px;
+    background: var(--color-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: var(--color-black);
+}
+
+.profile-stats {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.stat-item {
+    background: rgba(245, 240, 232, 0.05);
+    padding: 16px;
+    border-radius: var(--radius-md);
+    flex: 1;
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.stat-label {
+    font-size: 10px;
+    color: var(--text-secondary);
+}
+
+.dna-chart {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.dna-chart svg {
+    height: 100%;
+    filter: drop-shadow(0 0 10px rgba(201, 168, 76, 0.2));
+}
+
+.favorites-section {
+    margin-bottom: 40px;
+}
+
+.favorites-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.favorite-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: rgba(245, 240, 232, 0.05);
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(245, 240, 232, 0.1);
+}
+
+.btn-remove-fav {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.settings-section {
+    margin-bottom: 40px;
+}
+
+.setting-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(245, 240, 232, 0.05);
+}
+
+/* Toggle Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #333;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked+.slider {
+    background-color: var(--color-gold);
+}
+
+input:checked+.slider:before {
+    transform: translateX(20px);
+}
+
+/* A11Y Overrides */
+.a11y-high-contrast {
+    --text-secondary: #fff;
+    --color-gold: #ffea00;
+}
